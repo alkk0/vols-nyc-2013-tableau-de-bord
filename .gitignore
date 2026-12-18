@@ -1,0 +1,6 @@
+data/derived/
+reports/
+__pycache__/
+.venv/
+~$*.xlsx
+.DS_Store
